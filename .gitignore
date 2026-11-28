@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+*.csv
+!dataset/bank-additional-full.csv
+.DS_Store
